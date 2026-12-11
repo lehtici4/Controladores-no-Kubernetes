@@ -1,0 +1,13 @@
+# formativa de 30/04/2026: um pod "solto", sem controlador
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-30-04
+  labels:
+    integrante: leticia-vieira-leite
+spec:
+  containers:
+    - name: nginx-container
+      image: nginx
+      ports:
+        - containerPort: 80

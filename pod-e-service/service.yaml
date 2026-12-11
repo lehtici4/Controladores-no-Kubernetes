@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: svc-30-04
+spec:
+  type: NodePort
+  selector:
+    integrante: leticia-vieira-leite
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 80
+      nodePort: 30001
